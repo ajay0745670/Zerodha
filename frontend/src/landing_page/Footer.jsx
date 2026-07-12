@@ -32,7 +32,7 @@ function Footer() {
           </div>
           <div className="col">
             <p>Support</p>
-            <a href="">Contact</a>
+            <a href="">Contact</a> 
             <br />
             <a href="">Support portal</a>
             <br />

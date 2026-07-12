@@ -14,7 +14,7 @@ function HomePage() {
       <Awards />
       <Stats />
       <Pricing />
-      <Education />
+      <Education />  
       <OpenAccount />
     </>
   );
